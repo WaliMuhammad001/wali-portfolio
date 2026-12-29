@@ -13,8 +13,10 @@ for(const name of pages){
   else if(!/^(https?:|mailto:|data:)/.test(href))assert(fs.statSync(path.resolve(path.dirname(page),href.split('#')[0])).isFile(),name+' missing asset '+href);
  }
 }
-const app=fs.readFileSync(path.join(root,'assets/app.js'),'utf8');
+const app=fs.readFileSync(path.join(root,'assets/app.e18ecee779.js'),'utf8');
 new Function(app);
 for(const id of ['elan','altura','safe','notes','tasks'])assert(app.includes("id:'"+id+"'"),'Missing project '+id);
 assert.equal(fs.readFileSync(path.join(root,'Wali_Muhammad_Resume.pdf')).subarray(0,4).toString(),'%PDF');
+assert.equal(fs.readFileSync(path.join(root,'assets/style.146dfe8b55.css'),'utf8'),fs.readFileSync(path.join(root,'assets/style.css'),'utf8'),'fingerprinted CSS mismatch');
+assert.equal(fs.readFileSync(path.join(root,'assets/app.e18ecee779.js'),'utf8'),fs.readFileSync(path.join(root,'assets/app.js'),'utf8'),'fingerprinted JS mismatch');
 console.log('PASS: static assets, internal navigation, JavaScript syntax, five project records, PDF signature');
