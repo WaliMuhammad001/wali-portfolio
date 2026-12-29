@@ -1,0 +1,204 @@
+.desk {
+  --panel: #fff;
+  --accent: #164639;
+  --soft: #edf2eb;
+  --sub: #52655e;
+  background: #f6f7f3;
+  min-height: 100vh;
+  padding: 0 max(5vw, (100vw - 1240px)/2) 6rem;
+  font-size: 0.96rem;
+}
+.desk.night {
+  --panel: #201b15;
+  --accent: #e6bf87;
+  --soft: #32291e;
+  --sub: #c7bba9;
+  background: #120f0c;
+}
+.dbnav,
+.dtop,
+.dactions,
+.dfilters,
+.move {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.dbnav,
+.dtop {
+  justify-content: space-between;
+}
+.dbnav {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.dbnav a:first-child {
+  font: 2rem var(--serif);
+}
+.desk button,
+.desk input,
+.desk select,
+.dbnav a:last-child {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 10px 15px;
+  width: auto;
+  margin: 0;
+  min-height: 44px;
+  font-size: 0.9rem;
+}
+.desk button:disabled {
+  opacity: 0.44;
+  cursor: default;
+}
+.desk button:hover:not(:disabled),
+.dbnav a:last-child,
+.desk button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--panel);
+}
+.desk h1 {
+  font: clamp(3rem, 5vw, 5rem) / 1 var(--serif);
+  margin: 8px 0;
+}
+.dtop {
+  padding: 42px 0 18px;
+}
+.desk small {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+  margin-top: 4px;
+}
+.dgrid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 18px;
+  margin: 18px 0 36px;
+}
+.stats,
+.week {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 12px;
+  color: var(--sub);
+}
+.stats b {
+  display: block;
+  font: 2.6rem/1 var(--serif);
+  color: var(--accent);
+}
+.week > div {
+  display: flex;
+  gap: 4px;
+  margin-top: 12px;
+}
+.week button {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  flex: 1;
+  gap: 5px;
+  border: none;
+  background: var(--soft);
+  padding: 8px 3px;
+  height: 132px;
+  font-size: 0.79rem;
+}
+.week i {
+  width: 50%;
+  border-radius: 3px 3px 0 0;
+  background: currentColor;
+}
+.dfilters input:first-child {
+  flex: 1;
+  min-width: 190px;
+}
+.dfilters {
+  margin-bottom: 18px;
+}
+.drow {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr 2fr;
+  align-items: center;
+  gap: 10px;
+}
+.drow .dactions {
+  justify-content: flex-end;
+}
+.drecord,
+.empty {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+.desk .tag {
+  padding: 6px 12px;
+  background: var(--soft);
+  width: max-content;
+  border-radius: 25px;
+  font-size: 0.84rem;
+}
+.desk .Cancelled {
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+.desk .Requested {
+  background: #f6e8cb;
+  color: #734b00;
+}
+.move {
+  margin-top: 16px;
+  background: var(--soft);
+  padding: 16px;
+}
+@media (max-width: 850px) {
+  .dgrid {
+    grid-template-columns: 1fr;
+  }
+  .drow {
+    grid-template-columns: 1fr 1fr;
+  }
+  .drow .dactions {
+    grid-column: 1/-1;
+    justify-content: start;
+  }
+  .stats,
+  .week {
+    padding: 15px;
+  }
+  .dtop {
+    padding-top: 28px;
+  }
+  .desk .dbnav a:first-child {
+    font-size: 1.6rem;
+  }
+  .desk button,
+  .desk input,
+  .desk select,
+  .dbnav a:last-child {
+    padding: 8px;
+  }
+  .drow .tag {
+    margin: 4px 0;
+  }
+  .week button {
+    padding: 8px 1px;
+  }
+  .dfilters input:first-child {
+    flex-basis: 100%;
+  }
+}
+.drecord details p {
+  white-space: pre-line;
+  line-height: 1.65;
+}

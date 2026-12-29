@@ -1,0 +1,56 @@
+{
+  "restaurant": false,
+  "zone": "Europe/Madrid",
+  "slots": [
+    "10:00",
+    "12:00",
+    "14:00",
+    "16:00"
+  ],
+  "resources": [
+    "Villa Serena",
+    "Casa Vedrà",
+    "Finca Oliva",
+    "Villa Luna",
+    "Palma Marina"
+  ],
+  "capacity": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "items": [
+    {
+      "name": "Villa Serena",
+      "description": "An infinity pool follows the edge of the hillside. Inside, sliding glass walls open the living room to a shaded terrace overlooking the coast.",
+      "price": 4850000,
+      "image": "4"
+    },
+    {
+      "name": "Casa Vedrà",
+      "description": "Spend long afternoons on a private rooftop terrace with views of Es Vedrà. A pergola shades the outdoor dining area.",
+      "price": 2450000,
+      "image": "0"
+    },
+    {
+      "name": "Finca Oliva",
+      "description": "A traditional stone farmhouse with sage shutters and a garden of lavender and cypress. The kitchen opens onto a courtyard beside the pool.",
+      "price": 3650000,
+      "image": "1"
+    },
+    {
+      "name": "Villa Luna",
+      "description": "Curved balconies frame the mountains above Marbella. Two floors of glass bring the evening light into the main suite and living spaces.",
+      "price": 5950000,
+      "image": "2"
+    },
+    {
+      "name": "Palma Marina",
+      "description": "A waterfront home with broad views across the marina. Warm walnut cabinetry and pale stone floors carry through to the two bedroom suites.",
+      "price": 1850000,
+      "image": "3"
+    }
+  ]
+}

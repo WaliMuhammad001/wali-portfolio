@@ -1,0 +1,30 @@
+name: Verify portfolio and project releases
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  portfolio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/verify.mjs
+      - run: node --test scripts/validation.test.mjs
+  application:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project: [elan-dining, altura-estates]
+    defaults:
+      run:
+        working-directory: projects/${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm run verify

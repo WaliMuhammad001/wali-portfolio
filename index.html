@@ -1,189 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wali Muhammad Wattoo | Portfolio</title>
-    <style>
-        :root {
-            --main-color: #2E8B57;
-            --dark-color: #1E5C3A;
-            --light-text: #ffffff;
-            --card-bg: #3C7D59;
-            --accent-color: #A5D6A7;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--main-color);
-            color: var(--light-text);
-            line-height: 1.6;
-        }
-
-        header {
-            background-color: var(--dark-color);
-            padding: 20px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        header h1 {
-            margin-bottom: 5px;
-            font-size: 2rem;
-        }
-
-        nav {
-            margin-top: 10px;
-        }
-
-        nav a {
-            color: var(--accent-color);
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: #ffffff;
-        }
-
-        section {
-            padding: 60px 20px;
-            text-align: center;
-        }
-
-        .about, .skills, .projects, .contact {
-            background-color: var(--card-bg);
-            margin: 20px auto;
-            padding: 40px;
-            border-radius: 12px;
-            max-width: 900px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-        }
-
-        img.profile {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            object-fit: cover;
-            margin-bottom: 20px;
-            border: 4px solid var(--accent-color);
-        }
-
-        ul {
-            list-style: none;
-            padding-left: 0;
-            text-align: left;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        ul li {
-            margin-bottom: 10px;
-        }
-
-        form input, form textarea {
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
-            border: none;
-            border-radius: 6px;
-            background-color: #f0f0f0;
-            color: #000;
-        }
-
-        form button {
-            background-color: var(--accent-color);
-            color: #000;
-            padding: 10px 25px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: bold;
-        }
-
-        form button:hover {
-            background-color: #81c784;
-        }
-
-        footer {
-            background-color: var(--dark-color);
-            text-align: center;
-            padding: 20px;
-            color: var(--accent-color);
-        }
-    </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Wali Muhammad — mobile software developer focused on SwiftUI, Kotlin and REST API integration. Selected projects, experience and résumé."><meta name="theme-color" content="#f7f9fb"><title>Wali Muhammad | Mobile Software Developer</title>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-    <header>
-        <h1>Wali Muhammad Wattoo</h1>
-        <p>Web Developer | Shopify Expert | Meta Ads Manager</p>
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <section id="about" class="about">
-        <img src="Screenshot_20250524-103515.png" alt="Wali Muhammad Wattoo" class="profile">
-        <h2>About Me</h2>
-        <p>I’m a BSCS student currently in my 5th semester, working as a developer while managing my own Shopify store. I enjoy building modern websites, managing online stores, and helping businesses grow through digital strategies.</p>
-    </section>
-
-    <section id="skills" class="skills">
-        <h2>My Skills</h2>
-        <ul>
-            <li>C++, Java, C#</li>
-            <li>.NET Framework</li>
-            <li>HTML, CSS, JavaScript</li>
-            <li>Flutter</li>
-            <li>Shopify Store Creation</li>
-            <li>Meta Ads Management</li>
-        </ul>
-    </section>
-
-    <section id="projects" class="projects">
-        <h2>Projects</h2>
-        <ul>
-            <li><strong>Hotel Management System</strong> – A software to manage hotel bookings and operations.</li>
-            <li><strong>Online Voting System</strong> – A secure web platform for casting and counting votes.</li>
-            <li><strong>Inventory System</strong> – A desktop application for tracking product inventory and stock.</li>
-        </ul>
-    </section>
-
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <p>You can reach out to me through the form or directly via email or social media.</p>
-        <form>
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea rows="5" placeholder="Your Message" required></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-        <p style="margin-top: 20px;">
-            📞 <strong>0308 9027009</strong><br>
-            📧 <strong>walimuhammadwattoo2@gmail.com</strong><br>
-            🔗 Instagram: <a href="https://instagram.com/wali_watto" style="color:#A5D6A7;" target="_blank">@wali_watto</a><br>
-            🔗 LinkedIn: <strong>Wali Muhammad</strong>
-        </p>
-    </section>
-
-    <footer>
-        &copy; 2025 Wali Muhammad Wattoo. All rights reserved.
-    </footer>
-
-</body>
-</html>
+<a class="skip" href="#projects">Skip to projects</a>
+<header><div class="container nav"><a class="brand" href="#home">Wali Muhammad</a><nav class="nav-links" aria-label="Primary"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<main id="home" class="container">
+<section class="hero" aria-labelledby="name">
+<div class="hero-content"><p class="eyebrow">Rawalpindi, Pakistan · Open to internships and junior roles</p>
+<h1 id="name">Wali Muhammad</h1><h2 class="role">Mobile Software Developer</h2>
+<p class="intro">Final-year computer science student with hands-on experience in native Android development, SwiftUI and REST API integration. I build practical mobile applications and interactive web products.</p>
+<p class="stack">SwiftUI <span>·</span> Kotlin <span>·</span> Room <span>·</span> REST APIs</p>
+<div class="actions hero-actions"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="Wali_Muhammad_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a><a class="link" href="https://github.com/WaliMuhammad001" target="_blank" rel="noopener noreferrer">GitHub</a><a class="link" href="https://www.linkedin.com/in/wali-muhammad-063134344" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="link" href="mailto:walimuhammadwattoo2@gmail.com">Email</a></div></div>
+<aside class="summary" aria-label="Current profile"><p class="eyebrow">Focus</p><h3>Native mobile engineering</h3><p>SwiftUI and Kotlin applications backed by structured data, authenticated services and thoughtful interfaces.</p><dl><dt>Education</dt><dd>BS Computer Science, BIIT</dd><dt>Experience</dt><dd>Android internship &amp; Shopify development</dd><dt>Availability</dt><dd>Internship / junior developer</dd></dl></aside>
+</section>
+<section class="section" id="projects"><div class="sectionhead"><div><p class="eyebrow">Selected work</p><h2>Projects</h2></div><p>Mobile implementation, architecture and web applications. Open a case study to review the workflow, technical decisions and available evidence.</p></div>
+<div class="filters" id="filters" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="mobile" aria-pressed="false">Mobile</button><button class="filter" data-filter="web" aria-pressed="false">Web</button></div>
+<div id="cards" class="grid"></div>
+<noscript><p>Enable JavaScript to access the interactive project walkthroughs. <a href="engineering/android-review.html">Mobile implementation review</a> or <a href="engineering/report.html">Web project verification</a>.</p></noscript>
+</section>
+<section class="section" id="experience">
+<div class="sectionhead"><div><p class="eyebrow">Background</p><h2>Experience &amp; education</h2></div><p>Hands-on software development and academic collaboration.</p></div>
+<div class="timeline">
+<article><span>Final-year project · Team</span><h3>iOS Developer — SafeHer</h3><p>Contributed SwiftUI screens, mobile workflows and backend API integration to a cross-platform safety application. Worked with location data, trusted contacts and incident reporting.</p><p class="stack">Swift / SwiftUI / MapKit / REST</p></article>
+<article><span>3 months · Internship</span><h3>Android App Developer — AppSource</h3><p>Built MyNotes with rich-text editing, drawings, image attachments, reminders and local persistence; also developed a separate task management application.</p><p class="stack">Kotlin / Android XML / Room / Firebase / Jetpack Compose</p></article>
+<article><span>4 months · Industry experience</span><h3>Shopify Development — Markify Solutions</h3><p>Developed storefronts and responsive e-commerce interfaces around business requirements.</p><p class="stack">Shopify / responsive UI / e-commerce</p></article>
+<article><span>Expected graduation: June 2027</span><h3>BS Computer Science — BIIT</h3><p>Barani Institute of Information Technology, Rawalpindi.</p></article>
+</div></section>
+<section class="section" id="skills"><div class="sectionhead"><div><p class="eyebrow">Technical toolkit</p><h2>Skills</h2></div></div><div class="skills"><article class="skill"><h3>Mobile development</h3><p>Swift, SwiftUI, Kotlin, Android XML, Jetpack Compose, MapKit</p></article><article class="skill"><h3>Application engineering</h3><p>REST API integration, Room, SQL Server, Firebase authentication, Git</p></article><article class="skill"><h3>Web and tools</h3><p>Shopify, responsive interfaces, Figma, Android Studio, Xcode</p></article></div></section>
+<section class="section evidence" id="engineering"><div class="sectionhead"><div><p class="eyebrow">Technical documentation</p><h2>Engineering evidence</h2></div><p>Project source inspection and reproducible checks, with clear testing scope.</p></div><div class="evidence-grid"><article class="proof"><h3>Native mobile projects</h3><p>SafeHer Swift source snapshot and MyNotes Kotlin source archive were inspected. No fresh device run is claimed.</p><a class="link" href="engineering/android-review.html">Read mobile implementation review</a></article><article class="proof"><h3>Web application verification</h3><p>Ten automated local checks passed across Élan Dining and Altura Estates, covering booking conflicts, account isolation and persistence.</p><a class="link" href="engineering/report.html">Read verification report</a></article><article class="proof"><h3>Scheduling data model</h3><p>Inspect a selected source example covering reservation records and slot constraints.</p><a class="link" href="engineering/scheduling-schema.ts" download>Download schema source</a></article></div></section>
+<section class="section cta" id="contact"><div><p class="eyebrow">Contact</p><h2>Get in touch</h2><p>Available for software development internships and junior mobile development roles.</p></div><div class="actions"><a class="btn primary" href="mailto:walimuhammadwattoo2@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/wali-muhammad-063134344" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/WaliMuhammad001" target="_blank" rel="noopener noreferrer">GitHub</a></div></section>
+</main><footer class="container"><span>© <span id="year"></span> Wali Muhammad</span><a href="#home">Back to top</a></footer>
+<dialog id="case" aria-labelledby="caseTitle"><div class="dialog-head"><div><span class="kicker" id="caseTag"></span><h2 id="caseTitle"></h2></div><button class="close" aria-label="Close case study">×</button></div><div class="dialog-body"><p id="caseDesc"></p><div class="case-gallery hidden" id="caseGallery"></div><h3>Product &amp; engineering</h3><div class="case-layout" id="caseInfo"></div><h3>Interactive walkthrough</h3><div class="demo" id="demo"></div><p id="caseNote" class="small"></p><div class="actions"><a id="caseSource" class="btn" hidden download>Download runnable source package</a><a id="caseContact" class="btn primary" href="mailto:walimuhammadwattoo2@gmail.com">Request full project walkthrough</a></div></div></dialog>
+<script src="assets/validation.js" defer></script><script src="assets/app.js" defer></script>
+</body></html>

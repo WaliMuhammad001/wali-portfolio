@@ -1,0 +1,84 @@
+{
+  "restaurant": true,
+  "zone": "Europe/Paris",
+  "slots": [
+    "18:30",
+    "20:30"
+  ],
+  "resources": [
+    "Window 1",
+    "Window 2",
+    "Window 3",
+    "Salon 4",
+    "Salon 5",
+    "Salon 6",
+    "Alcove 7",
+    "Alcove 8"
+  ],
+  "capacity": [
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    6,
+    6
+  ],
+  "items": [
+    {
+      "name": "Scallop crudo",
+      "description": "Green apple, fennel and finger lime",
+      "price": 24,
+      "image": "a0"
+    },
+    {
+      "name": "Roasted beetroot",
+      "description": "Fresh chèvre, walnut and tarragon",
+      "price": 18,
+      "image": "a1"
+    },
+    {
+      "name": "Onion consommé",
+      "description": "Comté toast and thyme oil",
+      "price": 19,
+      "image": "a2"
+    },
+    {
+      "name": "Duck breast",
+      "description": "Sour cherry jus, parsnip and wood sorrel",
+      "price": 42,
+      "image": "duck"
+    },
+    {
+      "name": "Wild sea bass",
+      "description": "Braised leek, potato and lemon beurre blanc",
+      "price": 46,
+      "image": "a3"
+    },
+    {
+      "name": "Celeriac ravioli",
+      "description": "Brown butter, sage and hazelnut",
+      "price": 32,
+      "image": "b0"
+    },
+    {
+      "name": "Chocolate fondant",
+      "description": "Vanilla bean ice cream and hazelnut praline",
+      "price": 16,
+      "image": "p1"
+    },
+    {
+      "name": "Pear tarte Tatin",
+      "description": "Crème fraîche and salted caramel",
+      "price": 15,
+      "image": "b1"
+    },
+    {
+      "name": "Citrus pavlova",
+      "description": "Blood orange, yuzu and verbena",
+      "price": 14,
+      "image": "b2"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+.portalgrid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 7vw;
+  padding: 6vh 0;
+}
+.portalgrid > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.portalgrid > img {
+  width: 100%;
+  height: 68vh;
+  object-fit: cover;
+  position: sticky;
+  top: 5vh;
+}
+.portalgrid h1 {
+  margin: 18px 0;
+}
+.portalgrid p {
+  margin: 18px 0;
+  line-height: 1.6;
+}
+.portalgrid form {
+  margin-top: 36px;
+}
+.portalgrid .dactions {
+  margin: 18px 0;
+  gap: 14px;
+}
+.desk .portalgrid input,
+.desk .editor input,
+.desk .editor select,
+.desk .editor textarea {
+  display: block;
+  margin: 7px 0 16px;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 12px;
+  background: var(--panel);
+  font-size: 1rem;
+}
+.portalgrid form button:first-child,
+.desk .editor button:enabled {
+  background: var(--accent);
+  color: var(--panel);
+}
+.ticket {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.6;
+}
+.ticket h3 {
+  margin-top: 10px;
+}
+.ticket details,
+.drecord details {
+  margin: 12px 0;
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+}
+.ticket details p,
+.drecord details p {
+  white-space: pre-line;
+}
+summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.editor {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 24% 1fr 24%;
+  gap: 3vw;
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+}
+.editor img {
+  width: 100%;
+  aspect-ratio: 1.2;
+  object-fit: cover;
+}
+.editor h3 {
+  margin: 0 0 16px;
+}
+.editor textarea {
+  min-height: 122px;
+}
+.editor span {
+  display: block;
+  margin-top: 8px;
+}
+@media (max-width: 760px) {
+  .portalgrid,
+  .editor {
+    grid-template-columns: 1fr;
+  }
+  .portalgrid > img {
+    height: 34vh;
+  }
+  .editor img {
+    max-height: 245px;
+  }
+}
+.desk .portalgrid [aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--panel);
+}
+.drecord details {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}

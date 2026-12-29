@@ -1,0 +1,687 @@
+.journey {
+  height: 500svh;
+  position: relative;
+  --champagne: #f5d8a4;
+  --paper: #fff9ef;
+}
+.theatre {
+  color: var(--paper);
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  background: #130d0a;
+  --rail: 0.09;
+  --slide: 100%;
+  --turn: 71deg;
+  --lift: 1;
+  --pan: 0;
+}
+.theatre .poster,
+.theatre .lens,
+.grade,
+.ambience,
+.threshold {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+}
+.theatre .poster {
+  background: center center/cover url(/arrival.webp);
+}
+.theatre .lens {
+  display: block;
+}
+.theatre .grade {
+  background:
+    linear-gradient(
+      180deg,
+      #06080bc4,
+      transparent 30%,
+      transparent 61%,
+      #040a0ddb
+    ),
+    linear-gradient(85deg, #09141780, transparent 68%);
+}
+.paris .grade {
+  background:
+    linear-gradient(0deg, #070301db, transparent 35%, #0b0402a8),
+    radial-gradient(ellipse at center, #14060470, transparent 73%);
+}
+.theatre:not([data-scene="0"]) .grade {
+  background:
+    linear-gradient(90deg, #100903be, transparent 82%),
+    linear-gradient(
+      180deg,
+      #0d0906a1,
+      transparent 30%,
+      transparent 65%,
+      #080502d6
+    );
+}
+.marbella [data-scene="2"] .grade {
+  background:
+    linear-gradient(270deg, #130e0bcc, transparent 80%),
+    linear-gradient(
+      180deg,
+      #130d09ab,
+      transparent 29%,
+      transparent 60%,
+      #0a0805db
+    );
+}
+.paris [data-scene="2"] .poster {
+  filter: blur(32px) brightness(0.32);
+  transform: scale(1.25);
+}
+.paris [data-scene="2"] .lens {
+  width: min(62vw, 96svh);
+  height: min(62vw, 96svh);
+  left: auto;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  filter: drop-shadow(-20px 55px 35px #080402cc);
+}
+.paris [data-scene="2"] .grade {
+  background:
+    linear-gradient(90deg, #130603a8, transparent 55%),
+    linear-gradient(0deg, #0a04048a, transparent 20%);
+}
+.ambience {
+  box-shadow: inset 0 0 12vw #15060048;
+}
+.marbella [data-scene="0"] .ambience {
+  background: radial-gradient(ellipse at 14% 58%, #ff9b5a48, transparent 29%);
+  mix-blend-mode: screen;
+  opacity: var(--tone);
+}
+.theatre header {
+  color: var(--paper);
+  z-index: 7;
+  position: absolute;
+  top: 0;
+  background: transparent;
+  left: 0;
+  right: 0;
+  padding: 0 5.4vw;
+  width: auto;
+  height: clamp(84px, 12svh, 122px);
+  border: 0;
+}
+.theatre .brand {
+  color: inherit;
+}
+.theatre .brand svg {
+  filter: brightness(0) invert(1);
+}
+.theatre header nav {
+  font-size: 14px;
+}
+.theatre .primary,
+.theatre .outlineBtn {
+  background: #150d051a;
+  border: 1px solid #fff8;
+  border-radius: 30px;
+  color: var(--paper);
+  font: 14px "DM Sans";
+  text-transform: none;
+  letter-spacing: 0;
+  height: 46px;
+  padding: 0 23px;
+  backdrop-filter: blur(12px);
+}
+.theatre .primary:hover,
+.theatre .outlineBtn:hover {
+  background: var(--paper);
+  color: #201509;
+}
+.caption {
+  position: absolute;
+  left: 8%;
+  top: 49%;
+  z-index: 2;
+  transform: translateY(-50%);
+  width: 52%;
+  text-shadow: 0 4px 30px #1f100452;
+}
+.caption[inert] {
+  visibility: hidden;
+  pointer-events: none;
+}
+.caption :is(h1, h2) {
+  font: 400 clamp(70px, min(9vw, 15svh), 171px) / 0.9 var(--serif);
+  letter-spacing: -0.055em;
+  margin: 26px 0 24px;
+  color: var(--paper);
+}
+.caption em {
+  font-style: italic;
+  color: var(--champagne);
+}
+.caption:not(.shot0) em {
+  display: block;
+}
+.caption p {
+  font: clamp(15px, 1.23vw, 20px) / 1.62 "DM Sans";
+  color: #fff8efeb;
+  max-width: 24em;
+  margin: 0 0 28px;
+}
+.caption .place,
+.enterStory,
+.quiet {
+  font: 500 11px "DM Sans";
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+.place:before {
+  content: "";
+  width: 45px;
+  height: 1px;
+  background: currentColor;
+}
+.enterStory {
+  padding: 12px 0;
+  letter-spacing: 0.18em;
+}
+.enterStory span {
+  font: 21px Arial;
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #fff8;
+  border-radius: 50%;
+  transition: 0.36s;
+}
+.enterStory:hover span {
+  color: #270906;
+  background: var(--paper);
+  transform: translateY(5px);
+}
+.quiet {
+  padding: 12px 0;
+  border-bottom: 1px solid #fffd;
+  letter-spacing: 0.17em;
+}
+.marbella .shot0 {
+  top: 53%;
+}
+.marbella .shot0 h1 {
+  font-size: clamp(94px, min(11.7vw, 17.2svh), 206px);
+  line-height: 0.78;
+}
+.marbella .shot0 em {
+  display: block;
+  margin: 0 0 0.18em 0.28em;
+  color: #fff0d7;
+}
+.marbella .shot2 {
+  left: 59%;
+  width: 40%;
+}
+.paris .shot0 {
+  width: 100%;
+  left: 0;
+  text-align: center;
+}
+.paris .shot0 h1 {
+  font-size: clamp(94px, min(13.8vw, 21svh), 250px);
+  margin: 3.4svh 0;
+}
+.paris .shot0 .place,
+.paris .shot0 .enterStory {
+  justify-content: center;
+  margin: auto;
+}
+.paris .shot0 .place:after {
+  content: "";
+  width: 45px;
+  height: 1px;
+  background: currentColor;
+}
+.paris .shot0 .place {
+  color: #ffdfa7;
+}
+.paris .shot0 .enterStory {
+  flex-direction: column;
+  gap: 15px;
+}
+.endActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.endActions .tourLaunch,
+.featureAction {
+  display: inline-flex;
+  border-radius: 50px;
+  font-size: 15px;
+  height: 52px;
+  padding: 0 23px;
+  text-shadow: none;
+  align-items: center;
+}
+.featureAction {
+  background: var(--paper);
+  color: #231709;
+}
+.featureAction:hover {
+  background: var(--champagne);
+}
+.endActions .tourLaunch {
+  background: #120c0780;
+  border: 1px solid #fff7;
+}
+.transport,
+.stops,
+.timeline,
+.direction {
+  display: flex;
+  align-items: center;
+}
+.transport {
+  position: absolute;
+  left: 5.4%;
+  right: 5.4%;
+  bottom: 5svh;
+  justify-content: space-between;
+  z-index: 3;
+  gap: 20px;
+}
+.timeline {
+  font-size: 12px;
+  gap: 13px;
+  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+}
+.timeline > div {
+  background: #fff5;
+  width: 9vw;
+  height: 1px;
+}
+.timeline i {
+  display: block;
+  height: 1px;
+  background: white;
+  transform-origin: left;
+  transform: scaleX(var(--rail));
+}
+.timeline span:last-child {
+  opacity: 0.7;
+}
+.stops {
+  gap: 2.3vw;
+  font-size: 13px;
+}
+.stops button {
+  color: #fffc;
+  padding: 10px 0;
+  border-bottom: 1px solid transparent;
+}
+.stops button[aria-current="true"],
+.stops button:hover {
+  color: white;
+  border-color: var(--champagne);
+}
+.direction {
+  gap: 10px;
+}
+.direction button {
+  background: #10090729;
+  border: 1px solid #fff7;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font: 22px Arial;
+  transition: 0.2s;
+}
+.direction button:hover {
+  background: var(--paper);
+  color: #191107;
+}
+.threshold {
+  perspective: 1150px;
+  z-index: 1;
+  display: flex;
+  overflow: hidden;
+}
+.wing {
+  height: 100%;
+  width: 50.3%;
+  position: absolute;
+  left: 0;
+  transform-style: preserve-3d;
+  transform: translateX(calc(-1 * var(--slide)));
+}
+.wing + .wing {
+  left: auto;
+  right: 0;
+  transform: scaleX(-1) translateX(calc(-1 * var(--slide)));
+}
+.leaves {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  transform-style: preserve-3d;
+  background: #1a100a;
+}
+.leaves i {
+  display: block;
+  width: 8.4%;
+  height: 100%;
+  transform: rotateY(var(--turn));
+  transform-origin: left;
+  background:
+    repeating-linear-gradient(91deg, #ffe69b07 0px, #0002 1px, transparent 4px),
+    linear-gradient(110deg, #21150e, #493424 52%, #241a12);
+  box-shadow:
+    inset 2px 0 #a47744,
+    inset -6px 0 12px #100701b8;
+}
+.leaves i:last-child {
+  border-right: 3px solid #a77943;
+}
+.paris .leaves i {
+  background: linear-gradient(
+    95deg,
+    #150405,
+    #530f11 27%,
+    #310405 45%,
+    #150002 78%,
+    #220207
+  );
+  box-shadow: inset 3px 0 11px #170308;
+}
+.paris .leaves i:last-child {
+  border-right: 2px solid #bd8b51;
+}
+@media (max-width: 1000px) {
+  .stops {
+    gap: 14px;
+  }
+  .stops button {
+    font-size: 12px;
+  }
+  .theatre header nav {
+    font-size: 13px;
+  }
+  .caption {
+    width: 65%;
+  }
+  .marbella .shot2 {
+    left: 52%;
+    width: 46%;
+  }
+}
+@media (max-width: 800px) {
+  .theatre header {
+    height: 78px;
+    padding: 0 5vw;
+  }
+  .theatre header .primary,
+  .theatre header .outlineBtn {
+    height: 38px;
+    font-size: 12px;
+    padding: 0 13px;
+  }
+  .theatre header nav.show,
+  .theatre header nav.expanded {
+    background: #130e0df5;
+    color: #fff4e4;
+    z-index: 9;
+  }
+  .caption,
+  .marbella .shot2 {
+    width: 88%;
+    left: 6%;
+  }
+  .marbella .shot0 {
+    top: 56%;
+  }
+  .marbella .shot0 h1 {
+    font-size: clamp(73px, 20vw, 119px);
+  }
+  .paris .shot0 h1 {
+    font-size: clamp(65px, 16.7vw, 107px);
+  }
+  .caption :is(h1, h2) {
+    font-size: clamp(55px, 14vw, 90px);
+  }
+  .caption .place,
+  .enterStory,
+  .quiet {
+    font-size: 10px;
+    letter-spacing: 0.17em;
+  }
+  .caption p {
+    font-size: 15px;
+    max-width: 20em;
+  }
+  .transport {
+    bottom: 3.5svh;
+    gap: 5px;
+  }
+  .timeline {
+    gap: 7px;
+  }
+  .timeline > div {
+    width: 11vw;
+  }
+  .stops button:not([aria-current="true"]) {
+    display: none;
+  }
+  .direction {
+    gap: 6px;
+  }
+  .direction button {
+    width: 37px;
+    height: 37px;
+  }
+  .paris [data-scene="2"] .lens {
+    width: min(92vw, 47svh);
+    height: min(92vw, 47svh);
+    left: 50%;
+    top: 29%;
+    transform: translate(-50%, -50%);
+  }
+  .paris .shot2 {
+    top: 69%;
+    text-align: center;
+  }
+  .paris .shot2 em {
+    display: inline;
+  }
+  .paris .shot2 .place,
+  .paris .shot2 .quiet,
+  .paris .shot2 p {
+    margin: auto;
+    justify-content: center;
+  }
+  .paris .shot2 .place:before {
+    display: none;
+  }
+  .paris .shot2 h2 {
+    margin: 12px 0;
+  }
+  .endActions .tourLaunch,
+  .featureAction {
+    height: 46px;
+    font-size: 13px;
+    padding: 0 15px;
+  }
+}
+@media (max-height: 610px) {
+  .theatre header {
+    height: 58px;
+  }
+  .caption :is(h1, h2),
+  .paris .shot0 h1,
+  .marbella .shot0 h1 {
+    font-size: 14svh;
+    margin: 12px 0;
+  }
+  .caption p {
+    font-size: 13px;
+    margin: 0 0 9px;
+  }
+  .transport {
+    bottom: 2svh;
+  }
+  .caption .place {
+    font-size: 9px;
+  }
+  .direction button,
+  .enterStory span {
+    width: 34px;
+    height: 34px;
+  }
+  .endActions .tourLaunch,
+  .featureAction {
+    height: 38px;
+  }
+  .paris .shot0 .enterStory {
+    gap: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey {
+    height: 400svh;
+  }
+  .threshold {
+    display: none;
+  }
+}
+.theatre .threshold {
+  visibility: visible;
+  opacity: clamp(0, calc(var(--wipe) * 12), 1);
+}
+.leaves i {
+  position: relative;
+  transform-style: preserve-3d;
+}
+.leaves i:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 13px;
+  background: linear-gradient(180deg, #3b1f10, #a47248, #392413);
+  transform-origin: right;
+  transform: rotateY(-90deg);
+}
+.paris .leaves i:before {
+  display: none;
+}
+.paris .wing {
+  transform-origin: left;
+  transform: translateX(calc(-1 * var(--slide))) rotateY(var(--incline));
+}
+.paris .wing + .wing {
+  transform-origin: right;
+  transform: translateX(var(--slide)) scaleX(-1) rotateY(var(--incline));
+}
+.transitionLight {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: var(--wipe, 0);
+}
+.marbella [data-transition="1"] .threshold,
+.paris [data-transition="1"] .threshold {
+  display: none;
+}
+.marbella [data-transition="1"] .transitionLight {
+  background: radial-gradient(
+    ellipse at 72% 40%,
+    #fff9e9 6%,
+    #f7d2a4 40%,
+    #c48050 97%
+  );
+}
+.paris [data-transition="1"] .transitionLight {
+  opacity: 1;
+  background: radial-gradient(
+    circle at 66% 49%,
+    transparent 0 var(--iris),
+    #dab57c var(--iris),
+    #392318 calc(var(--iris) + 3px),
+    #0c0604 calc(var(--iris) + 21px)
+  );
+  visibility: visible;
+}
+.theatre[data-transition="2"] .threshold {
+  display: none;
+}
+.theatre[data-transition="2"] .transitionLight {
+  background: radial-gradient(ellipse at center, #2c1710, #090409);
+}
+.marbella [data-transition="2"] .transitionLight {
+  background: radial-gradient(ellipse at center, #173835, #071719);
+}
+.theatre .caption.shot3 h2 {
+  font-size: min(8.3vw, 13svh);
+}
+.theatre .caption.shot3 {
+  width: 72%;
+}
+@media (max-width: 800px) {
+  .theatre .caption.shot3 h2 {
+    font-size: 15vw;
+  }
+  .theatre .caption.shot3 {
+    width: 90%;
+  }
+  .paris [data-transition="1"] .transitionLight {
+    background-color: #110806;
+    opacity: var(--wipe);
+  }
+  .theatre header .mobile {
+    color: var(--paper);
+  }
+  .theatre .brand span {
+    font-size: 18px;
+  }
+  .theatre .tools {
+    gap: 9px;
+  }
+  .theatre header .primary {
+    padding: 0 10px;
+  }
+}
+@media (max-width: 430px) {
+  .theatre .brand svg {
+    width: 25px;
+  }
+  .theatre .brand span {
+    font-size: 16px;
+  }
+  .endActions {
+    gap: 6px;
+  }
+  .endActions .tourLaunch,
+  .featureAction {
+    height: 44px;
+    font-size: 12px;
+    padding: 0 11px;
+  }
+}
+@media (max-height: 600px) {
+  .theatre .caption.shot3 h2 {
+    font-size: 12svh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theatre .transitionLight {
+    display: none;
+  }
+}
